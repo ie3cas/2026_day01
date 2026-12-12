@@ -1,0 +1,18 @@
+{
+    "Script source tag": {
+        "scope": "html",
+        "prefix": "scr",
+        "body": [
+            "<script src=\"$1\"></script>"
+        ],
+        "description": "HTML script 태그와 src 경로 삽입"
+    },
+    "Stylesheet link tag": {
+        "scope": "html",
+        "prefix": "link",
+        "body": [
+            "link rel=\"stylesheet\" href=\"${1:test.css}\">"
+        ],
+        "description": "완성된 CSS link 태그 삽입"
+    }
+}

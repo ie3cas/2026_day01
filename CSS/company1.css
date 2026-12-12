@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    background-color: #fffaf0;
+    color: #343434;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 48px 20px;
+    background-color: #ffca5c;
+    color: #49351b;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+header p {
+    margin: 8px 0 24px;
+}
+
+nav a {
+    margin: 0 10px;
+    color: #49351b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 28px 20px;
+}
+
+main section {
+    margin: 20px 0;
+    padding: 26px;
+    background-color: #fff;
+    border-radius: 14px;
+}
+
+main h2 {
+    margin-top: 0;
+    color: #d66b35;
+}
+
+#about p,
+#products article p {
+    margin-bottom: 0;
+}
+
+#products article {
+    margin: 14px 0;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+#products article:nth-of-type(1) {
+    background-color: #fff5dc;
+}
+
+#products article:nth-of-type(1) h3 {
+    color: #795b27;
+}
+
+#products article:nth-of-type(2) {
+    background-color: #eaf6ff;
+}
+
+#products article:nth-of-type(2) h3 {
+    color: #356487;
+}
+
+#products article:nth-of-type(3) {
+    background-color: #f3edff;
+}
+
+#products article:nth-of-type(3) h3 {
+    color: #66518a;
+}
+
+#products article h3 {
+    margin-top: 0;
+}
+
+#values ul {
+    padding-left: 24px;
+}
+
+#values li {
+    padding: 4px 0;
+}
+
+#contact a {
+    color: #356487;
+}
+
+#contact p:last-child {
+    margin-bottom: 0;
+}
+
+footer {
+    padding: 20px;
+    background-color: #49351b;
+    color: #fffaf0;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}

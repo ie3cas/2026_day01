@@ -1,0 +1,566 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap");
+
+:root {
+    font-family: "DM Sans", "Segoe UI", sans-serif;
+    color: #fffaf0;
+    background: #171226;
+    font-synthesis: none;
+    font-weight: 400;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background:
+        radial-gradient(ellipse at 50% 37%, #39284e 0, transparent 38%),
+        radial-gradient(ellipse at 8% 85%, #24204a 0, transparent 35%),
+        #171226;
+}
+
+button {
+    font: inherit;
+}
+
+.casino {
+    width: min(100% - 40px, 1020px);
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 26px 0 18px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ffffff17;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #fffaf0;
+    font-family: Outfit, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+}
+
+.brand-icon {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 9px;
+    background: #f7c75c;
+    color: #38244b;
+    font-size: 1.15rem;
+}
+
+.demo-label {
+    margin: 0;
+    color: #c9c1d4;
+    font-size: 0.8rem;
+}
+
+.demo-label span {
+    margin-right: 5px;
+    color: #76db9a;
+    font-size: 0.6rem;
+}
+
+.game-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: clamp(36px, 8vw, 100px);
+    padding: 58px 5% 52px;
+}
+
+.game-copy {
+    padding-left: 12px;
+}
+
+.eyebrow {
+    margin: 0 0 13px;
+    color: #f4c76d;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0;
+    color: #fffaf0;
+    font-family: Outfit, sans-serif;
+    font-size: clamp(3.7rem, 8vw, 6.2rem);
+    font-weight: 800;
+    letter-spacing: -0.07em;
+    line-height: 0.88;
+}
+
+h1 span {
+    color: #f5c45b;
+}
+
+.intro {
+    margin: 23px 0 28px;
+    color: #c6bdcf;
+    font-size: 0.98rem;
+    line-height: 1.8;
+}
+
+.coin-card {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 200px;
+    padding: 12px 17px;
+    border: 1px solid #ffffff18;
+    border-radius: 14px;
+    background: #ffffff0a;
+}
+
+.coin-icon {
+    display: grid;
+    width: 39px;
+    height: 39px;
+    place-items: center;
+    border: 2px solid #ffd56e;
+    border-radius: 50%;
+    color: #ffd56e;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.coin-caption {
+    display: block;
+    margin-bottom: 2px;
+    color: #a9a0b5;
+    font-size: 0.72rem;
+}
+
+.coin-card strong {
+    color: #fffaf0;
+    font-family: Outfit, sans-serif;
+    font-size: 1.23rem;
+}
+
+.coin-card small {
+    color: #f5c45b;
+    font-size: 0.64rem;
+    letter-spacing: 0.06em;
+}
+
+.machine-wrap {
+    width: 100%;
+    max-width: 510px;
+    margin: 0 auto;
+}
+
+.machine {
+    position: relative;
+    padding: 22px clamp(18px, 4vw, 36px) 25px;
+    border: 1px solid #ffe28c;
+    border-radius: 25px;
+    background:
+        linear-gradient(145deg, #f8d77e 0%, #d99b40 12%, #f8d77e 19%, #a85148 20%, #713750 80%, #4b2750 100%);
+    box-shadow: 0 18px 0 #301e3d, 0 28px 55px #09071180, inset 0 2px 6px #fff4bb;
+}
+
+.machine-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 26px;
+}
+
+.machine-top p {
+    margin: 0;
+    color: #ffe596;
+    font-family: Outfit, sans-serif;
+    font-size: 0.86rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-shadow: 0 2px 2px #522141;
+}
+
+.light {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ffecad;
+    box-shadow: 0 0 11px #ffe382;
+    animation: twinkle 1s ease-in-out infinite alternate;
+}
+
+.light-right {
+    animation-delay: 0.5s;
+}
+
+.reel-frame {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+    margin: 18px 0 10px;
+    padding: 10px;
+    border: 5px solid #a34a46;
+    border-radius: 16px;
+    background: #572747;
+    box-shadow: inset 0 4px 9px #24152f, 0 2px 0 #ffda7c;
+}
+
+.reel {
+    display: grid;
+    min-width: 0;
+    aspect-ratio: 1 / 1.08;
+    place-items: center;
+    overflow: hidden;
+    border: 1px solid #ead8b2;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #fffdf6, #f1e8d8);
+    color: #282133;
+    font-family: "Segoe UI Emoji", sans-serif;
+    font-size: clamp(2.6rem, 8vw, 4rem);
+    text-shadow: 0 3px 2px #211a2620;
+}
+
+.reel.spinning {
+    animation: reel-shake 100ms linear infinite alternate;
+    filter: blur(1px);
+}
+
+.result {
+    min-height: 1.6em;
+    margin: 13px 0 16px;
+    color: #fff2c6;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.result.win {
+    color: #ffe27e;
+    animation: win-pop 380ms ease-out;
+}
+
+.machine-controls {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: end;
+    gap: 12px;
+}
+
+.bet-control {
+    min-width: 0;
+}
+
+.bet-label {
+    display: block;
+    margin-bottom: 7px;
+    color: #f4d8c9;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.bet-adjuster {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    height: 48px;
+    padding: 4px;
+    border: 1px solid #ffffff24;
+    border-radius: 12px;
+    background: #341c3d80;
+}
+
+.bet-adjuster button {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 auto;
+    border: 0;
+    border-radius: 9px;
+    background: #ffffff17;
+    color: #fffaf0;
+    font-size: 1.35rem;
+    cursor: pointer;
+}
+
+.bet-adjuster button:hover:not(:disabled) {
+    background: #ffffff30;
+}
+
+.bet-adjuster button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.bet-adjuster strong {
+    color: #ffe28c;
+    font-family: Outfit, sans-serif;
+    font-size: 1.05rem;
+}
+
+.spin-button {
+    min-height: 48px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #ffe58f, #f0ad42);
+    box-shadow: 0 4px 0 #b96c2d, 0 7px 15px #1c102c5c;
+    color: #49243f;
+    font-family: Outfit, sans-serif;
+    font-size: 1.08rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+    transition: transform 120ms ease, filter 120ms ease;
+}
+
+.spin-button:hover:not(:disabled) {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+}
+
+.spin-button:active:not(:disabled) {
+    box-shadow: 0 1px 0 #b96c2d;
+    transform: translateY(3px);
+}
+
+.spin-button:disabled {
+    filter: grayscale(0.55);
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.spin-button span {
+    color: #a44c49;
+    font-size: 0.76rem;
+}
+
+.recharge-button {
+    display: block;
+    margin: 16px auto 0;
+    padding: 8px 14px;
+    border: 1px solid #ffdc7c99;
+    border-radius: 999px;
+    background: transparent;
+    color: #ffe28c;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.recharge-button:hover {
+    background: #ffffff12;
+}
+
+.machine-note {
+    margin: 34px 0 0;
+    color: #958ba2;
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+.payouts {
+    padding: 20px 24px 23px;
+    border: 1px solid #ffffff15;
+    border-radius: 18px;
+    background: #ffffff08;
+}
+
+.payout-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.payout-heading h2 {
+    margin: 0;
+    color: #fffaf0;
+    font-family: Outfit, sans-serif;
+    font-size: 1.02rem;
+}
+
+.sparkle {
+    color: #f5c45b;
+    font-size: 1.1rem;
+}
+
+.payout-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+}
+
+.payout-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    min-height: 42px;
+    padding: 8px 11px;
+    border: 1px solid #ffffff12;
+    border-radius: 10px;
+    background: #ffffff08;
+    color: #e4dce9;
+    font-size: 0.81rem;
+}
+
+.payout-item span {
+    white-space: nowrap;
+}
+
+.payout-item strong {
+    color: #f5c45b;
+    white-space: nowrap;
+}
+
+footer {
+    padding-top: 20px;
+    color: #71687c;
+    font-family: Outfit, sans-serif;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-align: center;
+}
+
+footer span {
+    padding: 0 5px;
+    color: #f5c45b;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #fff0a8;
+    outline-offset: 3px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@keyframes twinkle {
+    to {
+        opacity: 0.45;
+        transform: scale(0.78);
+    }
+}
+
+@keyframes reel-shake {
+    to {
+        transform: translateY(4px);
+    }
+}
+
+@keyframes win-pop {
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+@media (max-width: 700px) {
+    .casino {
+        width: min(100% - 32px, 520px);
+    }
+
+    .game-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 42px 0 37px;
+    }
+
+    .game-copy {
+        padding-left: 5px;
+        text-align: center;
+    }
+
+    .eyebrow {
+        margin-bottom: 9px;
+    }
+
+    h1 {
+        font-size: clamp(3.5rem, 16vw, 5rem);
+    }
+
+    .intro {
+        margin: 15px 0 18px;
+        line-height: 1.6;
+    }
+
+    .coin-card {
+        text-align: left;
+    }
+
+    .machine-wrap {
+        max-width: 470px;
+    }
+}
+
+@media (max-width: 430px) {
+    .casino {
+        width: min(100% - 24px, 380px);
+        padding-top: 18px;
+    }
+
+    .game-layout {
+        padding-top: 33px;
+    }
+
+    .machine {
+        padding: 18px 16px 21px;
+        border-radius: 20px;
+    }
+
+    .reel-frame {
+        gap: 6px;
+        padding: 7px;
+    }
+
+    .machine-controls {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 8px;
+    }
+
+    .bet-adjuster button {
+        width: 32px;
+        height: 34px;
+    }
+
+    .payouts {
+        padding: 18px 12px;
+    }
+
+    .payout-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .payout-item {
+        padding: 8px;
+        font-size: 0.75rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

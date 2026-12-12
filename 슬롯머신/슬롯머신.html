@@ -1,0 +1,86 @@
+<!DOCTYPE html> <!-- 브라우저에 이 문서가 HTML5 형식임을 알립니다. -->
+<html lang="ko"> <!-- 페이지의 기본 언어를 한국어로 지정합니다. -->
+<head> <!-- 페이지 설정과 외부 파일 연결을 모아두는 영역입니다. -->
+    <meta charset="UTF-8"> <!-- 한글과 이모지가 깨지지 않도록 문자 인코딩을 지정합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- 모바일 화면 너비에 맞춰 페이지 크기를 조정합니다. -->
+    <meta name="theme-color" content="#171226"> <!-- 모바일 브라우저 주소 표시줄의 테마 색상을 지정합니다. -->
+    <title>럭키 스핀 - 슬롯머신</title> <!-- 브라우저 탭에 표시할 페이지 제목입니다. -->
+    <link rel="stylesheet" href="슬롯머신.css"> <!-- 같은 폴더의 CSS 파일을 연결해 화면 모양을 적용합니다. -->
+    <script src="슬롯머신.js" defer></script> <!-- 자바스크립트 파일을 연결하고 HTML을 읽은 뒤 실행하도록 합니다. -->
+</head> <!-- 설정 영역의 끝입니다. -->
+<body> <!-- 브라우저 화면에 실제로 표시될 내용을 담습니다. -->
+    <main class="casino"> <!-- 페이지의 주요 콘텐츠를 감싸는 바깥 영역입니다. -->
+        <header class="topbar"> <!-- 로고와 무료 플레이 안내를 담는 상단 영역입니다. -->
+            <a class="brand" href="#" aria-label="럭키 스핀 홈"> <!-- 브랜드 표시이며 aria-label은 보조기기에 읽힐 이름입니다. -->
+                <span class="brand-icon" aria-hidden="true">✦</span> <!-- 장식용 별 모양 아이콘입니다. -->
+                LUCKY SPIN <!-- 화면에 표시되는 브랜드 이름입니다. -->
+            </a> <!-- 브랜드 링크의 끝입니다. -->
+            <p class="demo-label"><span aria-hidden="true">●</span> 무료 플레이</p> <!-- 무료 게임임을 알리는 문구와 장식용 점입니다. -->
+        </header> <!-- 상단 영역의 끝입니다. -->
+
+        <section class="game-layout" aria-labelledby="game-title"> <!-- 소개와 슬롯머신을 나란히 배치하는 게임 영역입니다. -->
+            <div class="game-copy"> <!-- 게임 제목, 설명, 보유 코인을 담습니다. -->
+                <p class="eyebrow">오늘의 행운을 돌려봐요</p> <!-- 제목 위에 표시되는 짧은 소개 문구입니다. -->
+                <h1 id="game-title">LUCKY<br><span>SPIN</span></h1> <!-- 페이지의 주 제목이며 br은 줄바꿈, span은 스타일 구분용입니다. -->
+                <p class="intro">레버 대신 버튼을 누르고<br>행운의 조합을 만들어 보세요!</p> <!-- 게임 방법을 소개하며 br에서 줄을 바꿉니다. -->
+                <div class="coin-card" aria-label="보유 코인"> <!-- 현재 코인을 보여주는 카드이며 aria-label은 카드의 용도를 알려줍니다. -->
+                    <span class="coin-icon" aria-hidden="true">◎</span> <!-- 코인을 상징하는 장식 아이콘입니다. -->
+                    <div> <!-- 코인 이름과 숫자를 함께 묶습니다. -->
+                        <span class="coin-caption">내 코인</span> <!-- 코인 숫자 위에 표시할 설명입니다. -->
+                        <strong><span id="credits">1,000</span><small> COINS</small></strong> <!-- credits는 JavaScript가 현재 코인 수로 바꾸는 위치입니다. -->
+                    </div> <!-- 코인 정보 묶음의 끝입니다. -->
+                </div> <!-- 보유 코인 카드의 끝입니다. -->
+            </div> <!-- 게임 소개 영역의 끝입니다. -->
+
+            <div class="machine-wrap"> <!-- 슬롯머신과 안내 문구를 묶어 배치합니다. -->
+                <section class="machine" aria-label="슬롯머신"> <!-- 슬롯머신 전체 영역이며 보조기기에 영역 이름을 제공합니다. -->
+                    <div class="machine-top"> <!-- 기계 상단의 장식과 이름을 담습니다. -->
+                        <span class="light light-left" aria-hidden="true"></span> <!-- 왼쪽 장식 조명입니다. -->
+                        <p>★ LUCKY SPIN ★</p> <!-- 슬롯머신 상단에 보이는 기계 이름입니다. -->
+                        <span class="light light-right" aria-hidden="true"></span> <!-- 오른쪽 장식 조명입니다. -->
+                    </div> <!-- 기계 상단 영역의 끝입니다. -->
+                    <div class="reel-frame" aria-label="슬롯 결과"> <!-- 세 개의 릴을 감싸는 테두리 영역입니다. -->
+                        <div class="reel" id="reel-1" aria-label="첫 번째 릴">🍒</div> <!-- 첫 번째 릴이며 reel-1을 JavaScript가 회전시킵니다. -->
+                        <div class="reel" id="reel-2" aria-label="두 번째 릴">🔔</div> <!-- 두 번째 릴이며 reel-2를 JavaScript가 회전시킵니다. -->
+                        <div class="reel" id="reel-3" aria-label="세 번째 릴">🍋</div> <!-- 세 번째 릴이며 reel-3을 JavaScript가 회전시킵니다. -->
+                    </div> <!-- 릴을 감싸는 테두리 영역의 끝입니다. -->
+                    <p class="result" id="result" aria-live="polite">행운을 시험해 보세요!</p> <!-- 회전 결과를 표시하고 aria-live로 변경 내용을 알립니다. -->
+                    <div class="machine-controls"> <!-- 베팅 조절과 스핀 버튼을 담는 조작 영역입니다. -->
+                        <div class="bet-control"> <!-- 베팅 금액과 조절 버튼을 한데 묶습니다. -->
+                            <span class="bet-label">베팅 코인</span> <!-- 현재 베팅 금액의 설명입니다. -->
+                            <div class="bet-adjuster"> <!-- 베팅 감소, 금액, 증가 버튼을 배치합니다. -->
+                                <button id="decrease-bet" type="button" aria-label="베팅 코인 줄이기">−</button> <!-- 클릭하면 베팅 금액을 낮춥니다. -->
+                                <strong id="bet-amount">50</strong> <!-- JavaScript가 현재 베팅 금액을 표시하는 위치입니다. -->
+                                <button id="increase-bet" type="button" aria-label="베팅 코인 늘리기">+</button> <!-- 클릭하면 베팅 금액을 높입니다. -->
+                            </div> <!-- 베팅 조절 영역의 끝입니다. -->
+                        </div> <!-- 베팅 정보 영역의 끝입니다. -->
+                        <button class="spin-button" id="spin-button" type="button"> <!-- 클릭하면 JavaScript의 슬롯 회전 동작을 시작합니다. -->
+                            <span aria-hidden="true">✦</span> SPIN <span aria-hidden="true">✦</span> <!-- 버튼 글자와 장식용 별 아이콘입니다. -->
+                        </button> <!-- 스핀 버튼의 끝입니다. -->
+                    </div> <!-- 조작 영역의 끝입니다. -->
+                    <button class="recharge-button" id="recharge-button" type="button" hidden>코인 다시 받기</button> <!-- 코인이 부족할 때 JavaScript가 보여주는 충전 버튼입니다. -->
+                </section> <!-- 슬롯머신 전체 영역의 끝입니다. -->
+                <p class="machine-note">게임 속 가상 코인으로 즐기는 미니게임입니다.</p> <!-- 실제 돈이 아닌 가상 코인 게임임을 안내합니다. -->
+            </div> <!-- 슬롯머신 묶음 영역의 끝입니다. -->
+        </section> <!-- 게임 영역의 끝입니다. -->
+
+        <section class="payouts" aria-labelledby="payout-title"> <!-- 당첨 조합과 배수를 안내하는 영역입니다. -->
+            <div class="payout-heading"> <!-- 당첨표의 제목과 장식 아이콘을 담습니다. -->
+                <span class="sparkle" aria-hidden="true">✧</span> <!-- 제목 왼쪽의 장식용 반짝임입니다. -->
+                <h2 id="payout-title">행운의 조합</h2> <!-- 당첨표 제목이며 위 section의 이름으로도 사용됩니다. -->
+                <span class="sparkle" aria-hidden="true">✧</span> <!-- 제목 오른쪽의 장식용 반짝임입니다. -->
+            </div> <!-- 당첨표 제목 영역의 끝입니다. -->
+            <div class="payout-list"> <!-- 당첨 조합 목록을 담습니다. -->
+                <div class="payout-item"><span>7️⃣ 7️⃣ 7️⃣</span><strong>20배</strong></div> <!-- 숫자 7 세 개의 당첨 배수입니다. -->
+                <div class="payout-item"><span>💎 💎 💎</span><strong>10배</strong></div> <!-- 다이아몬드 세 개의 당첨 배수입니다. -->
+                <div class="payout-item"><span>🔔 🔔 🔔</span><strong>6배</strong></div> <!-- 종 세 개의 당첨 배수입니다. -->
+                <div class="payout-item"><span>🍋 🍋 🍋</span><strong>4배</strong></div> <!-- 레몬 세 개의 당첨 배수입니다. -->
+                <div class="payout-item"><span>🍒 🍒 🍒</span><strong>3배</strong></div> <!-- 체리 세 개의 당첨 배수입니다. -->
+                <div class="payout-item"><span>같은 그림 2개</span><strong>2배</strong></div> <!-- 세 릴 중 같은 그림이 두 개일 때의 당첨 배수입니다. -->
+            </div> <!-- 당첨 조합 목록의 끝입니다. -->
+        </section> <!-- 당첨표 영역의 끝입니다. -->
+
+        <footer>LUCKY SPIN <span>·</span> FUN &amp; LUCK</footer> <!-- 페이지 아래쪽에 표시되는 브랜드 문구입니다. -->
+    </main> <!-- 페이지 주요 콘텐츠 영역의 끝입니다. -->
+</body> <!-- 화면에 표시될 내용 영역의 끝입니다. -->
+</html> <!-- HTML 문서의 끝입니다. -->

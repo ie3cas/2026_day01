@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>두더지 잡기</title>
+    <link rel="stylesheet" href="두더지게임.css">
+    <script src="두더지게임.js" defer></script>
+</head>
+<body>
+    <main class="game">
+        <header class="game-header">
+            <p class="eyebrow">오늘의 미니 게임</p>
+            <h1>두더지 잡기</h1>
+            <p>30초 동안 나타나는 두더지를 잡아보세요!</p>
+        </header>
+
+        <section class="scoreboard" aria-label="게임 정보">
+            <p>점수 <span id="score" aria-live="polite">0</span></p>
+            <p>남은 시간 <span id="time">10</span>초</p>
+        </section>
+
+        <section class="board" aria-label="두더지 게임판">
+            <button class="hole" type="button" aria-label="구멍 1"><span class="mole" aria-hidden="true">🐹</span></button>
+            <button class="hole" type="button" aria-label="구멍 2"><span class="mole" aria-hidden="true">🐹</span></button>
+            <button class="hole" type="button" aria-label="구멍 3"><span class="mole" aria-hidden="true">🐹</span></button>
+            <button class="hole" type="button" aria-label="구멍 4"><span class="mole" aria-hidden="true">🐹</span></button>
+            <button class="hole" type="button" aria-label="구멍 5"><span class="mole" aria-hidden="true">🐹</span></button>
+            <button class="hole" type="button" aria-label="구멍 6"><span class="mole" aria-hidden="true">🐹</span></button>
+            <button class="hole" type="button" aria-label="구멍 7"><span class="mole" aria-hidden="true">🐹</span></button>
+            <button class="hole" type="button" aria-label="구멍 8"><span class="mole" aria-hidden="true">🐹</span></button>
+            <button class="hole" type="button" aria-label="구멍 9"><span class="mole" aria-hidden="true">🐹</span></button>
+        </section>
+
+        <p id="message" class="message" aria-live="polite">시작 버튼을 눌러 게임을 시작하세요.</p>
+        <button id="start-button" class="start-button" type="button">게임 시작</button>
+    </main>
+</body>
+</html>
